@@ -1,6 +1,6 @@
 # flutter_application_2
 
-A new Flutter project.
+Se realiza ejercicio 2 en donde se trabajo la introduccion a flutter.
 
 ## Getting Started
 
